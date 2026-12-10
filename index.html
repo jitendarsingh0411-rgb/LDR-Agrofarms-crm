@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#087443">
-
   <title>LDR CRM 1.0 | Login</title>
 
   <style>
@@ -28,7 +27,7 @@
       width: 100%;
       max-width: 440px;
       padding: 42px 36px;
-      background: #ffffff;
+      background: #fff;
       border: 1px solid #e3eee6;
       border-radius: 20px;
       box-shadow: 0 15px 40px rgba(0, 60, 35, 0.12);
@@ -81,7 +80,7 @@
       color: #263b30;
       font-size: 15px;
       outline: none;
-      transition: 0.2s;
+      transition: border-color 0.2s, box-shadow 0.2s;
     }
 
     input:focus {
@@ -150,11 +149,11 @@
       border: none;
       border-radius: 9px;
       background: #087443;
-      color: #ffffff;
+      color: #fff;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
-      transition: 0.2s;
+      transition: background 0.2s, transform 0.2s;
     }
 
     .login-btn:hover {
@@ -207,7 +206,6 @@
 </head>
 
 <body>
-
   <main class="login-box">
 
     <div class="brand">
@@ -304,6 +302,5 @@
       alert("Password reset facility will be available after backend setup.");
     });
   </script>
-
 </body>
 </html>
